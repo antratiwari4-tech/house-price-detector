@@ -1,2 +1,28 @@
-# house-price-detector
-Trains a Gradient Boosting regression model on the California Housing dataset (20,640 districts) Lets users change income, house age, rooms, population ,location, returns a price estimate Shows model performance (R², mean absolute error) and features drive prices Includes engineered features: bedroom ratio, income per room, nearest coastal city.
+# California House Price Predictor
+
+A web app that estimates median house value for a California district using machine learning.
+
+**Live demo:** _paste your Streamlit link here_
+
+## What it does
+- Trains a Gradient Boosting regression model on the California Housing dataset (20,640 districts)
+- Lets users change income, house age, rooms, population and location, and returns a price estimate
+- Shows model performance (R², mean absolute error) and which features drive prices
+- Includes engineered features: bedroom ratio, income per room, distance to nearest major coastal city
+
+## Results
+- R² on held-out test set: _fill in from the app_
+- Mean absolute error: _fill in from the app_
+- Strongest drivers: median income and location
+
+## Tech
+Python, pandas, scikit-learn, Streamlit
+
+## Run locally
+```
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+## Limitations
+Data is from the 1990 census and house values are capped at $500,000, so predictions are for learning purposes, not real estate advice.

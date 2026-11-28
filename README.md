@@ -1,5 +1,5 @@
 # California House Price Predictor
-
+https://house-price-detector-bnhmaddfqn7ftmy6wvitvb.streamlit.app/
 A web app that estimates median house value for a California district using machine learning.
 
 **Live demo:** _paste your Streamlit link here_
@@ -11,8 +11,8 @@ A web app that estimates median house value for a California district using mach
 - Includes engineered features: bedroom ratio, income per room, distance to nearest major coastal city
 
 ## Results
-- R² on held-out test set: _fill in from the app_
-- Mean absolute error: _fill in from the app_
+- R² on held-out test set: 0.849
+- Mean absolute error:$29256
 - Strongest drivers: median income and location
 
 ## Tech
